@@ -1,6 +1,7 @@
 {
   "sourceLanguages": [
     { "name": "Czech", "file": "data/czech.json" },
+    { "name": "Czech 2", "file": "data/czech_2.json" },
     { "name": "Slovak", "file": "data/slovak.json" },
     { "name": "Dutch", "file": "data/dutch.json" },
     { "name": "Ukrainian", "file": "data/ukrainian.json" },
