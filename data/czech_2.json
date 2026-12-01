@@ -190,56 +190,56 @@
       "id": 3,
       "title": "Och tatíčku, vstávejte, och můj tatíčku, z hrobu vstávejte",
       "original": "Och tatíčku, vstávejte! <br>och můj tatíčku! <br>z hrobu vstávejte, <br>požehnání nám dejte. <br>Och mamičko, vstávejte! <br>och má mamičko! <br>z hrobu vstávejte, <br>požehnání nám dejte. <br>„Dcero, dcero, nevolej! <br>och má dcero! <br>na ně nevolej, <br>těžkosti mi nedělej. <br>Jsem od tebe daleko, <br>och jsem od tebe tuze daleko, <br>ležím v hrobě hlyboko!“ ",
-      "english": "Oh father, get up! <br>Oh my father! <br>Rise from the grave, <br>give us your blessing. <br>Oh mother, get up! <br>Oh my mother! <br>Rise from the grave, <br>give us your blessing. <br>\"Daughter, daughter, do not call! <br>Oh my daughter! <br>Do not call on them, <br>do not cause me trouble. <br>I am far from you, <br>oh I am very far from you, <br>lying deep in the grave!\"",
+      "english": "Oh daddy, get up! <br>oh my daddy! <br>get up from the grave, <br>give us a blessing. <br>Oh mommy, get up! <br>oh my mommy! <br>get up from the grave, <br>give us a blessing. <br>„Daughter, daughter, do not call! <br>oh my daughter! <br>do not call upon me, <br>do not cause me distress. <br>I am far away from you, <br>oh I am very far away from you, <br>I am lying deep in the grave!“  ",
       "coloredWords": [1, 2, 5, 7, 8, 9, 11, 13, 14, 17, 19, 20, 21, 23, 24, 25, 26, 29, 32, 33, 35, 39, 44, 45, 46, 48, 49]
     },
     {
       "id": 4,
       "title": "Já mám holubičku, můj zlatej Jeníčku, já mám holubičku, mám",
       "original": "Já mám holubičku, <br>můj zlatej Jeníčku! <br>já mám holubičku, mám: <br>přijď ke mně, můj milý, <br>až se den nachýlí, <br>já ti holubičku, <br>můj zlatej Jeníčku! <br>já ti holubičku dám.",
-      "english": "I have a little dove, <br>my dear Jeníček! <br>I have a little dove, I do: <br>come to me, my dear, <br>when the day fades, <br>I will give you a little dove, <br>my dear Jeníček! <br>I will give you a little dove.",
+      "english": "I have a little dove, <br>my golden Jeníček! <br>I have a little dove, I do: <br>come to me, my darling, <br>when the day draws to a close, <br>I will give you the little dove, <br>my golden Jeníček! <br>I will give you the little dove.",
       "coloredWords": [1, 2, 4, 5, 7, 8, 9, 10, 14, 17, 18, 21, 23, 24, 27, 28]
     },
     {
       "id": 5,
       "title": "Co jsem se nažala, snopů navázala na tom našem dvoře, ičko musím jíti",
       "original": "Co jsem se nažála, <br>snopů navázala <br>na tom našem dvoře: <br><br>ičko muším jití, <br>´šečko vopustiti <br>– to mám nejvíc hoře!",
-      "english": "How many sheaves I tied up <br>in our yard: <br><br>I have to go to milking, <br>leave everything <br>– that’s what I dread the most!",
+      "english": "How much I have reaped, <br>how many sheaves I have bound <br>in that yard of ours: <br><br>now I must go, <br>leave everything behind <br>– that is my greatest sorrow!",
       "coloredWords": [3, 4, 5, 9, 11, 14, 17, 18, 19]
     },
     {
       "id": 6,
       "title": "Až z toho Spáňova pudu, což já se vohlížet budu, vohlídnu se jednú, dvakrát",
       "original": "Až z toho Spáňova pudu, <br>což já se vohlížet budu: <br>vohlídnu se jednu, dvakrát, <br>po třetí už budu plakat. <br><br>Má zlatá Spáňovská cesto, <br>což je mně po tobě teskno: <br>ne tak po tě, má cestičko, <br>ako po tě, má hubičko! <br><br>Mý zlaty Spáňovsky hory, <br>což mě má hlavička bolí: <br>bolí, bolí, pobolívá, <br>že mně chlapec vodpovídá.",
-      "english": "From that Spáňov instinct, <br>which I will watch over: <br>I will watch once, twice, <br>the third time I will already cry. <br><br>My golden Spáňov path, <br>how I long for you: <br>not so much for you, my little path, <br>as for you, my little mouth! <br><br> My golden Spáňov mountains, <br>how my little head aches: <br>it aches, aches, aches slightly <br>because the boy answers me.",
+      "english": "When I leave that Spáňov, <br>how much I will look back: <br>I will look back once, twice, <br>the third time I will already cry. <br><br>My golden Spáňov road, <br>how much I miss you: <br>not so much you, my little road, <br>as you, my sweetheart! <br><br>My golden Spáňov mountains, <br>how my little head aches: <br>it aches, it aches, it hurts, <br>because the boy is turning me down.",
       "coloredWords": [3, 4, 8, 10, 13, 15, 16, 18, 20, 22, 28, 34, 39, 41, 42, 43, 47, 48, 49, 50, 51, 54, 55]
     },
     {
       "id": 7,
       "title": "Dycky lidi povídají",
       "original" : "Dycky lidi povídají, <br>že my nic nemámy: <br>a my mámy na ponebí <br>půl votypky slámy!",
-      "english": "People often say <br>that we have nothing: <br>but we have <br>half a bale of straw in the loft!",
+      "english": "People always say <br>that we have nothing: <br>and we have half a bundle of straw <br>in the attic!", 
       "coloredWords" : [0, 1, 2, 6, 9, 11, 13, 14]
     },
     {
       "id": 8,
       "title": "Ženo má, ženo má",
       "original" : "Ženo má, ženo má, <br>ženo má maličká! <br>já tebe radši mám, <br>než husar koníčka. <br> <br>Husar má koníčka <br>za dvě stě tolarů: <br>já tebe, ženo má, <br>zadarmo dostanu. <br> <br>Husar má koníčka <br>pro to své jezdění: <br>a já tě, ženo má, <br>pro své potěšení.",
-      "english": "My wife, my wife,  <br>my little wife!  <br>I love you more than a hussar  <br>loves his horse.  <br> <br>The hussar has a horse  <br>worth two hundred thalers:  <br>I get you, my wife,  <br>for free.  <br> <br>The hussar has a horse  <br>for his riding:  <br>and I have you, my wife,  <br>for my pleasure.",
+      "english": "My wife, my wife, <br>my little wife! <br>I like you more <br>than a hussar likes his little horse. <br> <br>A hussar has his little horse <br>for two hundred thalers: <br>I will get you, my wife, <br>for free. <br> <br>A hussar has his little horse <br>for his riding: <br>and I have you, my wife, <br>for my pleasure.",
       "coloredWords" : [0, 1, 2, 3, 4, 6, 9, 10, 12, 13, 14, 15, 16, 20, 23, 24, 25, 26, 28, 29, 33, 37, 41]
     },
     {
       "id": 9,
       "title": "Však nám tak nebude, až se oženíme",
       "original" : "1. Však nám tak nebude,<br>až se oženíme,<br>však nám tak nebude,<br>až se vdáme.<br><br>2. Dáme si dělati<br>vošatku na smetí,<br>dáme si dělati<br>na ženu hůl.<br><br>3. Žena hůl vobrátí,<br>mužovi namlátí,<br>žena hůl vobrátí,<br>mužovi dá",
-      "english": "1. But it won't be so for us,   <br>when we get married,   <br>but it won't be so for us,   <br>when we wed.   <br> <br>2. We will have made   <br>a little basket for trash,   <br>we will have made   <br>a stick for the woman.   <br> <br>3. The woman will turn the stick,   <br>beat the man with it,   <br>the woman will turn the stick,   <br>give it to the man.",
+      "english": "1. Surely it will not be like this for us,<br>when we get married [of a man],<br>surely it will not be like this for us,<br>when we get married [of a woman].<br><br>2. We will have made for ourselves<br>a basket for trash,<br>we will have made for ourselves<br>a stick for the wife.<br><br>3. The wife will turn the stick around,<br>she will thrash the husband,<br>the wife will turn the stick around,<br>she will give it to the husband.",
       "coloredWords" : [3, 7, 10, 14, 16, 18, 19, 21, 22, 24, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
     },
     {
       "id": 10,
       "title": "Já mám holku pokornou",
       "original" : "1. Já mám holku pokornou, <br>ona líhá pod kůlnou, <br>koupil sem jí prsten, <br>po prsteně postel, <br>postýlku malovanou, <br>aby líhala se mnou. <br> <br>2. Já bych s tebou líhala, <br>jen kdybych se nebála, <br>abys mě nepodved´, <br>něco mně nevyved´, <br>jako minulou zimu <br>roztrhals mně peřinu",
-      "english": "1. I have a humble girl,   <br>she lies down under the shed,   <br>I bought her a ring,   <br>a bed for the ring,   <br>a painted little bed,   <br>so she would lie down with me.  <br>  <br>2. I would lie down with you,   <br>if only I weren't afraid,   <br>that you wouldn't deceive me,   <br>that you wouldn't do something to me,   <br>like last winter   <br>when you tore my quilt.",
+      "english": "1. I have a humble girl, <br>she sleeps under a shed, <br>I bought her a ring, <br>after the ring, a bed, <br>a painted little bed, <br>so she would sleep with me. <br> <br>2. I would sleep with you, <br>if only I weren't afraid, <br>that you would deceive me, <br>play some trick on me, <br>like last winter <br>you tore my feather duvet.",
       "coloredWords" : [2, 3, 4, 6, 8, 9, 12, 14, 15, 16, 17, 21, 29, 35, 40, 43, 45, 46, 47, 49]
     },
     {
@@ -247,7 +247,7 @@
       "url": 4,
       "title": "Ach cestičko",
       "original": "1. Ach cestičko, cesto ušlapaná,  <br>ach cestičko k mý milý,  <br>dyž sem k vám chodíval, vaši dceru chtíval,  <br>chodili k vám jiný.  <br> <br>2. Škoda cesty, co sem se nachodil,  <br>škoda kroku jednoho,  <br>má zlatá Nanynko, drahá holubinko,  <br>škoda věku mladého.  <br> <br>3. Dyby bylo na tom krásném nebi  <br>tolik krásných hvězdiček,  <br>co mně moje milá, holka roztomilá,  <br>dala hubiček.  <br> <br>4. Dyby bylo na celičkém světě  <br>tolik krásných klášterů,  <br>co mně moje milá, holka roztomilá,  <br>dala noclehů.",
-      "english": "1. Oh little path, trampled path, <br> oh little path to my beloved,  <br> when I used to come to you, and desired your daughter,  <br> others came to you.   <br> <br>2. What a waste of the road I have walked,  <br>what a waste of a single step,  <br>my golden Nanynka, dear little dove,  <br>what a waste of young age.   <br> <br>3. If there were as many beautiful stars  <br>in the lovely sky  <br>as my beloved, lovely girl,  <br>gave me kisses.   <br> <br>4. If there were as many beautiful monasteries  <br>in the whole world  <br>as my beloved, lovely girl,  <br>gave me shelter for the night.",
+      "english": "1. Oh little path, well-trodden road,  <br>oh little path to my beloved,  <br>when I used to come to your house, wanting your daughter,  <br>others used to come to you.  <br> <br>2. A pity for the road that I walked so much,  <br>a pity for a single step,  <br>my golden Nanynka, dear little dove,  <br>a pity for my young age.  <br> <br>3. If only there were in that beautiful sky  <br>as many beautiful little stars  <br>as my beloved, lovely girl,  <br>gave me little kisses.  <br> <br>4. If only there were in the whole wide world  <br>as many beautiful monasteries  <br>as my beloved, lovely girl,  <br>gave me places to sleep for the night.",
       "coloredWords": [
         2,
         3,
@@ -298,7 +298,7 @@
       "url": 192,
       "title": "Na zelenej louce",
       "original": "1. Na zelenej louce travička zelená,  <br>pověz mi, má milá,  <br>pověz mi, má milá,  <br>s kýms včera seděla?  <br> <br>2. Seděla sem s hochem,  <br>co bych zapírala,  <br>měsíček nesvítil,  <br>já ho nepoznala.  <br> <br>3. Měsíček nesvítil,  <br>svítily vězdičky,  <br>von měl modrý voči  <br>a bledý tvářičky.",
-      "english": "1. On the green meadow, green grass,  <br> tell me, my dear,  <br> tell me, my dear,  <br> with whom were you sitting yesterday?  <br>  <br> 2. I was sitting with a boy,  <br> I wouldn't deny it,  <br> the moon wasn’t shining,  <br> I didn’t recognize him.  <br>  <br> 3. The moon wasn’t shining,  <br> the stars were shining,  <br> he had blue eyes  <br> and pale cheeks.",
+      "english": "1. On the green meadow, the green grass,  <br>tell me, my dear,  <br>tell me, my dear,  <br>who were you sitting with yesterday?  <br> <br>2. I was sitting with a boy,  <br>why would I deny it,  <br>the moon was not shining,  <br>I did not recognize him.  <br> <br>3. The moon was not shining,  <br>the stars were shining,  <br>he had blue eyes  <br>and pale cheeks.",
       "coloredWords": [
         2,
         3,
@@ -332,7 +332,7 @@
       "url": 531,
       "title": "Náš táta mě pořád nutí (menuet)",
       "original": "1. Náš táta mě pořád nutí:  <br>Franto, žeň se!  <br>A já nemám žádné chuti, <br>mně se nechce.  <br> <br>2. Tátovi to bylo lehce,  <br>vzal si mámu,  <br>a já si mám vzíti jinou,  <br>cizí pannu.",
-      "english": "1. Our dad keeps urging me:  <br>Franta, get to work!  <br>And I have no desire,  <br>I don’t feel like it.  <br> <br>2. It was easy for dad,  <br>he took mom,  <br>and I’m supposed to take another,  <br>strange virgin.",
+      "english": "1. Our dad keeps forcing me:  <br>Franta, get married!  <br>And I have no desire at all, <br>I don't want to.  <br> <br>2. It was easy for dad,  <br>he married mom,  <br>and I am supposed to marry another,  <br>a strange maiden.",
       "coloredWords": [
         2,
         4,
@@ -357,7 +357,7 @@
       "id": 14,
       "title": "Já mám holubičku, můj zlatej Jeníčku, já mám holubičku, mám",
       "original": "Já mám holubičku, <br>můj zlatej Jeníčku! <br>já mám holubičku, mám: <br>přijď ke mně, můj milý, <br>až se den nachýlí, <br>já ti holubičku, <br>můj zlatej Jeníčku! <br>já ti holubičku dám.",
-      "english": "I have a little dove, <br>my dear Jeníček! <br>I have a little dove, I do: <br>come to me, my dear, <br>when the day fades, <br>I will give you a little dove, <br>my dear Jeníček! <br>I will give you a little dove.",
+      "english": "I have a little dove, <br>my golden Jeníček! <br>I have a little dove, I do: <br>come to me, my darling, <br>when the day draws to a close, <br>I will give you the little dove, <br>my golden Jeníček! <br>I will give you the little dove.",
       "coloredWords": [1, 2, 4, 5, 7, 8, 9, 10, 14, 17, 18, 21, 23, 24, 27, 28]
     },
     {
@@ -365,7 +365,7 @@
       "url": 96,
       "title": "Panímámo zlatá, otvírejte vrata",
       "original": "1. Panímámo zlatá,<br> otvírejte vrata,<br> vedeme vám nevěstičku<br> ze samého zlata.<br>2. Panímámo zlatá,<br>otevřete síňku,<br>vedeme vám nevěstičku<br>dobrou hospodyňku<br>",
-      "english": "1. Dear lady,  <br>open the gates,  <br>we are bringing you a bride  <br>made entirely of gold.  <br>2. Dear lady,  <br>open the hall,  <br>we are bringing you a bride,  <br>a good housewife.",
+      "english": "1. Golden lady of the house,<br> open the gate,<br> we are bringing you a little bride<br> made of pure gold.<br>2. Golden lady of the house,<br>open the little hall,<br>we are bringing you a little bride,<br>a good housekeeper.<br>",
       "coloredWords": [
         1,
         2,
