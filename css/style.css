@@ -510,3 +510,6 @@ kbd {
 }
 
 .back-to-app-btn:hover { background: #c8c0b8; }
+
+#eval-screen .container { max-width: 1400px; }
+.text-box { max-width: none; }
